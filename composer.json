@@ -1,0 +1,39 @@
+{
+    "name": "haunt/roles",
+    "description": "A package to handle user roles and permissions in a Haunt application.",
+    "version": "1.0",
+    "authors": [
+        {
+            "name": "crotanite",
+            "email": "crotanite@lumitestudios.com"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/lumite-studios/haunt-common"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "haunt/common": "dev-main",
+        "spatie/laravel-sluggable": "^3.8"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27"
+    },
+    "autoload": {
+        "psr-4": {
+            "Haunt\\Roles\\": "src/",
+            "Haunt\\Roles\\Seeders\\": "database/seeders"
+        }
+    },
+    "extra": {
+        "haunt": {
+            "name": "Haunt: Roles",
+            "plugin": "\\Haunt\\Roles\\RolesPlugin"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

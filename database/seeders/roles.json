@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Owner",
+        "description": "A user who owns the application.",
+        "color": "purple",
+        "groups": [
+            "owner",
+            "administrator"
+        ]
+    },
+    {
+        "name": "Administrator",
+        "description": "A user who has administrator privileges.",
+        "color": "purple",
+        "groups": [
+            "administrator"
+        ]
+    }
+]

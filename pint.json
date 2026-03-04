@@ -1,0 +1,16 @@
+{
+    "preset": "laravel",
+    "rules": {
+        "class_attributes_separation": {
+            "elements": {
+                "const": "none"
+            }
+        },
+        "no_superfluous_phpdoc_tags": false,
+        "phpdoc_align": {
+            "align": "vertical",
+            "spacing": 1
+        },
+        "phpdoc_separation": false
+    }
+}
